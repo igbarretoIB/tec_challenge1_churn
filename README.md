@@ -1,1 +1,2 @@
-# tec_challenge1_churn
+# Projeto tec challenge 1: Churn
+  
